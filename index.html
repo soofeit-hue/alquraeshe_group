@@ -244,7 +244,7 @@ function build(S){
   html += `<section id="coatings"><div class="wrap"><div class="sh"><h2>أنواع الطلاء</h2><span>حماية ولون ومظهر</span></div><div class="gl">${C.map(([n,d,sw])=>`<div class="co"><h3>${n}</h3><p>${d}</p><small>الألوان المتوفرة لدينا</small><div class="sw">${sw.map(([c,l])=>`<span><i style="background:${c}"></i>${l}</span>`).join('')}</div></div>`).join('')}</div><p class="small">الألوان على الشاشة تقريبية، واطلب العيّنات من محلنا.</p></div></section>`;
   document.getElementById('main').innerHTML = html;
   const links = [...document.querySelectorAll('nav a')];
-  const spy = new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ links.forEach(l=>l.classList.toggle('on', l.dataset.id===en.target.id)); const on=links.find(l=>l.dataset.id===en.target.id); if(on) on.scrollIntoView({block:'nearest',inline:'nearest'}); } }); },{rootMargin:'-40% 0px -55% 0px'});
+  const spy = new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ links.forEach(l=>l.classList.toggle('on', l.dataset.id===en.target.id)); const on=links.find(l=>l.dataset.id===en.target.id); if(on){ const bar=on.parentElement, r=on.getBoundingClientRect(), br=bar.getBoundingClientRect(); bar.scrollBy({left:(r.left+r.width/2)-(br.left+br.width/2), behavior:'smooth'}); } } }); },{rootMargin:'-40% 0px -55% 0px'});
   tabs.forEach(([id])=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
   if (location.hash) { const t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView(); }
 }
