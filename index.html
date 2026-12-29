@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كتالوج مجموعة علاء القريشي</title>
+<meta name="claude:search" content="كتالوج إلكتروني بأسلوب منيو المطاعم لشركة زجاج وألمنيوم، يُفتح من رمز QR على الهاتف. أقسام للشبابيك والأبواب والواجهات والأعمال الداخلية وأنواع الزجاج والطلاء، وكل منتج يفتح نافذة بتفاصيله وزر تواصل. تصميم بألوان التركواز والكحلي.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F3F7F8,#0A1820);--card:light-dark(#FFFFFF,#11252F);--ink:light-dark(#0F2433,#E8F1F4);--mute:light-dark(#4A5B6B,#A9BCC6);--line:light-dark(#DCE5EA,#22404D);--teal:light-dark(#0B7E7C,#5FD6D2);--tint:light-dark(#DDF1F0,#143A40);--navy:#0F2433}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans Arabic',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cairo,'IBM Plex Sans Arabic',sans-serif;margin:0;line-height:1.3}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+a{color:var(--teal)}
+button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:28px 0 30px;text-align:center}
+.hero .logo{background:#fff;border-radius:22px;padding:14px 18px;display:inline-block;margin-bottom:16px}
+.hero img{width:min(240px,60vw);height:auto;display:block}
+.hero h1{font-size:clamp(26px,6.5vw,38px);font-weight:800}
+.hero p{color:#C9D6E2;margin:8px auto 0;max-width:34ch;font-size:16px}
+.hero .loc{margin-top:14px;display:inline-flex;gap:6px;align-items:center;background:rgba(95,214,210,.14);color:#5FD6D2;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div class="logo"><img src="logo.png" alt="شعار مجموعة علاء القريشي"></div>
+    <h1>مجموعة علاء القريشي للزجاج والألمنيوم الحديث</h1>
+    <p>مختصون بكافة الأعمال الزجاجية والألمنيوم الحديث</p>
+    <div class="loc"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>نعمل في جميع محافظات العراق</div>
+  </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a.on{background:var(--teal);border-color:var(--teal);color:light-dark(#fff,#0A1820)}
+</style>
+<nav aria-label="أقسام الكتالوج"><div class="wrap" id="tabs"></div></nav>
+
+<style>
+section{padding:28px 0 6px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sh h2{font-size:26px;font-weight:800}
+.sh span{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.item{all:unset;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.item:hover{transform:translateY(-2px)}
+.item:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.pic{background:var(--tint);aspect-ratio:4/3;display:grid;place-items:center;color:var(--teal)}
+.pic svg{width:46%;height:auto}
+.pic{position:relative}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;display:block}
+.pic img.pro{background:#0F2433}
+.item .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.item h3{font-size:18px;font-weight:700}
+.item p{margin:0;color:var(--mute);font-size:14px;line-height:1.6}
+.item .more{color:var(--teal);font-size:14px;font-weight:600;margin-top:4px}
+.photo-note{color:var(--mute);font-size:13px;margin:10px 0 0}
+.car{position:relative;margin-bottom:16px}
+.track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 86%;scroll-snap-align:center;aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:var(--tint);color:var(--teal);display:grid;place-items:center;position:relative}
+@media(min-width:620px){.slide{flex-basis:48%}}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;display:block}
+.slide svg{width:34%;height:auto;opacity:.8}
+.slide.work{aspect-ratio:4/5;background:#0F2433}
+.slide.work img{background:#0F2433}
+.slide em{position:absolute;bottom:10px;right:12px;font-style:normal;font-size:13px;color:var(--mute);background:var(--card);border-radius:999px;padding:2px 10px}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.nav2 button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;display:grid;place-items:center}
+.nav2 button:focus-visible{outline:3px solid var(--teal)}
+.nav2 span{color:var(--mute);font-size:14px}
+.sub{font-family:Cairo,sans-serif;font-weight:700;font-size:17px;margin:4px 0 10px}
+</style>
+<style>
+.fr{position:relative;aspect-ratio:4/5;width:100%;background:#14181b url(marble.jpg) center/cover;container-type:inline-size;overflow:hidden}
+.fr::before{content:"";position:absolute;inset:2.6%;border:1px solid #96784A;pointer-events:none}
+.fr .ph{position:absolute;left:7.4%;right:7.4%;top:6%;bottom:20%;display:flex;align-items:center;justify-content:center}
+.fr .ph img{position:static;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border:3px solid #C9A86E;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.55);background:none}
+.fr .band{position:absolute;left:7.4%;right:7.4%;bottom:4.5%;height:11%;display:flex;align-items:center;justify-content:space-between;gap:4%}
+.fr .lg{height:100%;background:#F8F6F1;border:2px solid #C9A86E;border-radius:1.6cqw;padding:1.2cqw 2cqw;display:flex;align-items:center}
+.fr .lg img{position:static;height:100%;width:auto;background:none;border:0}
+.fr .ct{display:flex;flex-direction:column;align-items:flex-end;direction:ltr;text-align:left;line-height:1.25;border-top:2px solid #C9A86E;padding-top:1.4cqw}
+.fr .ct b{font:700 4.4cqw Inter,system-ui,sans-serif;color:#F5F0E6;white-space:nowrap}
+.fr .ct span{font:600 2.9cqw Inter,system-ui,sans-serif;color:#C9A86E;white-space:nowrap}
+.fr.post{background:#0F2433}
+.fr.post img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border:0;background:none}
+.fr.empty .ph span{color:#C9A86E;font:700 6cqw Cairo,sans-serif;border:2px dashed #96784A;border-radius:8px;padding:6cqw 9cqw}
+.pic{aspect-ratio:auto!important;background:none!important}
+.slide{aspect-ratio:auto!important;background:none!important;flex-basis:82%!important}
+@media(min-width:620px){.slide{flex-basis:46%!important}}
+</style>
+<main id="main"><p class="wrap" style="padding:40px 16px;color:var(--mute)">جارٍ تحميل الكتالوج…</p></main>
+
+<style>
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.gc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.gc h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.gc.best{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal)}
+.gc dl{margin:0;display:grid;gap:8px}
+.gc dt{font-size:13px;color:var(--mute)}
+.gc dd{margin:0;font-size:15px}
+.tip{background:var(--navy);color:#fff;border-radius:18px;padding:16px 18px;margin-top:14px}
+.tip b{color:#5FD6D2;font-family:Cairo,sans-serif;font-size:17px;display:block}
+.tip p{margin:4px 0 0;color:#C9D6E2}
+.co{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.sw{display:flex;flex-wrap:wrap;gap:10px 16px}
+.sw span{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.sw i{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);flex:none}
+.co h3{font-size:19px;font-weight:700}
+.co p{margin:0;color:var(--mute);font-size:15px}
+.co small{color:var(--teal);font-weight:600;font-size:14px}
+.small{color:var(--mute);font-size:13px;margin-top:8px}
+</style>
+
+<style>
+.contact{background:var(--navy);color:#fff;margin-top:34px;padding:32px 0 40px}
+.contact h2{font-size:28px;font-weight:800;margin-bottom:16px}
+.cl{display:grid;gap:10px}
+.cl a,.cl div{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;color:#fff;text-decoration:none;min-height:56px}
+.cl svg{flex:none;color:#5FD6D2}
+.cl span{display:flex;flex-direction:column;line-height:1.5}
+.cl small{color:#A9BCC6;font-size:13px}
+.contact .foot{color:#A9BCC6;font-size:13px;margin-top:22px;text-align:center}
+</style>
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>تواصل معنا</h2>
+    <div class="cl">
+      <a id="waLink" href="https://www.instagram.com/alquraeshe_group/"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/></svg><span><small>واتساب</small><b id="waText" dir="ltr">رقم الواتساب</b></span></a>
+      <a id="telLink" href="tel:07723515288"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>اتصال هاتفي</small><b id="telText" dir="ltr">0772 351 5288</b></span></a>
+      <div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>العنوان</small><b>الكوت، شارع المغرب، بناية العنقاء، المحل الأخير</b></span></div>
+      <a href="https://www.instagram.com/alquraeshe_group/"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg><span><small>إنستغرام</small><b dir="ltr">@alquraeshe_group</b></span></a>
+      <div><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg><span><small>فيسبوك</small><b>مجموعة علاء القريشي للزجاج والألمنيوم الحديث</b></span></div>
+    </div>
+    <p class="foot">نعمل في جميع محافظات العراق</p>
+  </div>
+</footer>
+
+<style>
+.sheet{position:fixed;inset:0;z-index:20;display:none;align-items:flex-end;justify-content:center;background:rgba(5,15,22,.55)}
+.sheet.open{display:flex}
+.panel{position:relative;background:var(--card);width:min(760px,100%);max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;animation:up .22s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+.panel .pic{aspect-ratio:16/10}
+.panel .pic svg{width:34%}
+.pb{padding:18px 18px 24px;display:flex;flex-direction:column;gap:12px}
+.pb .cat{color:var(--teal);font-weight:600;font-size:14px}
+.pb h3{font-size:26px;font-weight:800}
+.pb p{margin:0;color:var(--mute)}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.specs div{background:var(--bg);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}
+.specs small{color:var(--mute);font-size:13px}
+.specs b{font-size:15px}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--teal);color:light-dark(#fff,#0A1820);text-decoration:none;font-weight:700;border-radius:14px;min-height:52px;font-size:17px}
+.x{position:absolute;z-index:2;top:0;left:0;margin:20px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(15,36,51,.75);color:#fff;cursor:pointer;display:grid;place-items:center}
+.x:focus-visible,.cta:focus-visible{outline:3px solid #5FD6D2;outline-offset:2px}
+</style>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sTitle">
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+{
+// ===== رقم الواتساب وحساب إنستغرام =====
+const PHONE = '9647723515288';
+const PHONE_TEXT = '0772 351 5288';
+const IG = 'https://www.instagram.com/alquraeshe_group/';
+const wa = t => 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent('السلام عليكم، أريد الاستفسار عن: ' + t);
+const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const G = [
+ ['الزجاج العادي',false,[['طريقة التصنيع','زجاج مسطّح (فلوت) بدون معالجة إضافية'],['القوة','القوة الأساسية للزجاج'],['عند الكسر','قطع كبيرة وحادة'],['القصّ والثقب','ممكن في أي وقت'],['عزل الصوت','عادي'],['الأشعة فوق البنفسجية','تمرّ معظمها'],['الاستخدامات','الشبابيك العادية والإطارات'],['السعر','الأقل']]],
+ ['السيكوريت',true,[['طريقة التصنيع','يُسخَّن لدرجة عالية ثم يُبرَّد بسرعة'],['القوة','أقوى من العادي بنحو 4 إلى 5 أضعاف'],['عند الكسر','حبيبات صغيرة غير حادة'],['القصّ والثقب','غير ممكن بعد التقسية، يُقصّ قبلها'],['عزل الصوت','عادي'],['الأشعة فوق البنفسجية','تمرّ معظمها'],['الاستخدامات','الشاورات وأبواب الزجاج وواجهات المحلات والقواطع'],['السعر','متوسط']]],
+ ['اللامنيت',false,[['طريقة التصنيع','لوحان أو أكثر بينهما طبقة شفافة (PVB)'],['القوة','قريبة من العادي، ويبقى متماسكًا عند الكسر'],['عند الكسر','يتشقّق ويبقى ملتصقًا بالطبقة الوسطى'],['القصّ والثقب','ممكن'],['عزل الصوت','أفضل من غيره'],['الأشعة فوق البنفسجية','يحجب معظمها'],['الاستخدامات','الواجهات والسقوف الزجاجية والدرابزين وأماكن الأمان'],['السعر','الأعلى عادةً']]]
+];
+
+const C = [
+ ['الطلاء البودرة (الكهروستاتيكي)','بودرة ملوّنة تُرشّ كهربائيًا ثم تُخبز في فرن، فتعطي طبقة متجانسة مقاومة للخدش والعوامل الجوية.',[['#1A1A1A','أسود'],['#383E42','أنتراسيت'],['#8B6E58','كابتشينو'],['#F4F4F2','أبيض']]],
+ ['الأكسدة (الأنودايز)','معالجة كهربائية تكوّن طبقة أكسيد صلبة من الألمنيوم نفسه، فتحميه من التآكل وتعطيه مظهرًا معدنيًا.',[['#1F1F1F','أسود'],['#CDB891','شمباني'],['#C9CDD1','فضي']]],
+ ['الطلاء الخشبي','تُنقل نقشة الخشب بالحرارة فوق طبقة طلاء بودرة، فيبدو الألمنيوم كالخشب دون أن يتأثر بالرطوبة.',[['#5A3A22','صاجي غامق']]]
+];
+
+// ===== قراءة ملف المحتوى catalog.txt =====
+function parse(txt){
+  const S = []; let sec = null, prod = null, target = null;
+  for (let raw of txt.split(/\r?\n/)) {
+    const l = raw.trim();
+    if (!l || l.startsWith('#')) continue;
+    let m;
+    if ((m = l.match(/^\[قسم\]\s*(.+)$/))) { sec = {name:m[1], works:[], items:[]}; S.push(sec); prod = null; target = null; continue; }
+    if (!sec) continue;
+    if (/^\[أعمال\]$/.test(l)) { prod = null; target = sec.works; continue; }
+    if ((m = l.match(/^\[منتج\]\s*(.+)$/))) { prod = {t:m[1], d:'', sp:[], ph:[], cat:sec.name}; sec.items.push(prod); target = prod.ph; continue; }
+    if (/\.(jpe?g|png|webp|gif)$/i.test(l) && !l.includes(' ')) { if (target) target.push(l); continue; }
+    if ((m = l.match(/^([^:：]+)[:：]\s*(.+)$/)) && prod) {
+      if (m[1].trim() === 'الوصف') prod.d = m[2]; else prod.sp.push([m[1].trim(), m[2]]);
+    }
+  }
+  return S;
+}
+
+// ===== الإطار الفاخر حول كل صورة =====
+const band = `<div class="band"><div class="lg"><img src="logo.png" alt=""></div><div class="ct"><b>${PHONE_TEXT}</b><span>@alquraeshe_group</span></div></div>`;
+const fr = (src, alt) => src
+  ? (/(^|\/)post-/i.test(src)
+      ? `<div class="fr post"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></div>`
+      : `<div class="fr"><div class="ph"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></div>${band}</div>`)
+  : `<div class="fr empty"><div class="ph"><span>الصور قريبًا</span></div>${band}</div>`;
+
+const car = (list, alt) => {
+  const sl = list.map((src,i)=>`<div class="slide">${fr(src, alt + ' ' + (i+1))}</div>`);
+  return `<div class="car"><div class="track">${sl.join('')}</div>${sl.length>1?`<div class="nav2"><button data-d="-1" aria-label="الصورة السابقة"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 6l6 6-6 6"/></svg></button><span>${sl.length.toLocaleString('ar')} صور، اسحب للمزيد</span><button data-d="1" aria-label="الصورة التالية"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 6l-6 6 6 6"/></svg></button></div>`:''}</div>`;
+};
+const step = b => {
+  const tr = b.closest('.car').querySelector('.track'), ks=[...tr.children];
+  const r = tr.getBoundingClientRect(), mid = r.left + r.width/2;
+  let i = 0, best = 1e9; ks.forEach((k,j)=>{const q=k.getBoundingClientRect(),d=Math.abs(q.left+q.width/2-mid); if(d<best){best=d;i=j}});
+  const n = Math.max(0, Math.min(ks.length-1, i + +b.dataset.d));
+  ks[n].scrollIntoView({behavior:'smooth', block:'nearest', inline:'center'});
+};
+document.addEventListener('click', e=>{ const b=e.target.closest('.nav2 button'); if(b) step(b); });
+
+const waL = document.getElementById('waLink');
+waL.href = wa('الكتالوج'); document.getElementById('waText').textContent = PHONE_TEXT;
+document.getElementById('telLink').href = 'tel:' + PHONE_TEXT.replace(/\s/g,'');
+document.getElementById('telText').textContent = PHONE_TEXT;
+
+let all = [];
+function build(S){
+  const tabs = [...S.map((s,i)=>['s'+(i+1), s.name]),['glass','أنواع الزجاج'],['coatings','أنواع الطلاء'],['contact','تواصل معنا']];
+  document.getElementById('tabs').innerHTML = tabs.map(([id,n])=>`<a href="#${id}" data-id="${id}">${esc(n)}</a>`).join('');
+  let html = S.map((s,si)=>`<section id="s${si+1}"><div class="wrap"><div class="sh"><h2>${esc(s.name)}</h2><span>${s.items.length.toLocaleString('ar')} منتجات</span></div>${s.works.length?`<div class="sub">من أعمالنا</div>${car(s.works,'من أعمالنا - '+s.name)}`:''}<div class="sub">المنتجات</div><div class="grid">${s.items.map(p=>{const k=all.push(p)-1;return `<button class="item" data-k="${k}" aria-haspopup="dialog"><div class="pic">${fr(p.ph[0], p.t)}</div><div class="tx"><h3>${esc(p.t)}</h3><p>${esc(p.d.split(/،|:|\.\s/)[0])}</p><span class="more">التفاصيل${p.ph.length>1?' · '+p.ph.length.toLocaleString('ar')+' صور':''} ←</span></div></button>`}).join('')}</div></div></section>`).join('');
+  html += `<section id="glass"><div class="wrap"><div class="sh"><h2>أنواع الزجاج</h2><span>مقارنة سريعة</span></div><div class="gl">${G.map(([n,b,rows])=>`<div class="gc${b?' best':''}"><h3>${n}</h3><dl>${rows.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div>`).join('')}</div><div class="tip"><b>نصيحتنا</b><p>للشاورات والأبواب الزجاجية اختر السيكوريت، وللواجهات والسقوف وأماكن الأمان اختر اللامنيت. ويمكن جمع الاثنين في زجاج لامنيت من ألواح سيكوريت.</p></div><p class="small">المعلومات عامة وقد تختلف حسب السماكة والمصنع.</p></div></section>`;
+  html += `<section id="coatings"><div class="wrap"><div class="sh"><h2>أنواع الطلاء</h2><span>حماية ولون ومظهر</span></div><div class="gl">${C.map(([n,d,sw])=>`<div class="co"><h3>${n}</h3><p>${d}</p><small>الألوان المتوفرة لدينا</small><div class="sw">${sw.map(([c,l])=>`<span><i style="background:${c}"></i>${l}</span>`).join('')}</div></div>`).join('')}</div><p class="small">الألوان على الشاشة تقريبية، واطلب العيّنات من محلنا.</p></div></section>`;
+  document.getElementById('main').innerHTML = html;
+  const links = [...document.querySelectorAll('nav a')];
+  const spy = new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ links.forEach(l=>l.classList.toggle('on', l.dataset.id===en.target.id)); const on=links.find(l=>l.dataset.id===en.target.id); if(on) on.scrollIntoView({block:'nearest',inline:'nearest'}); } }); },{rootMargin:'-40% 0px -55% 0px'});
+  tabs.forEach(([id])=>{ const el=document.getElementById(id); if(el) spy.observe(el); });
+  if (location.hash) { const t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView(); }
+}
+
+const sheet = document.getElementById('sheet'), panel = document.getElementById('panel');
+let last = null;
+function open(k){
+  const p = all[k]; last = document.activeElement;
+  panel.innerHTML = `<button class="x" id="x" aria-label="إغلاق"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div style="padding:76px 14px 0">${p.ph.length?car(p.ph,p.t):fr('',p.t)}</div><div class="pb"><span class="cat">${esc(p.cat)}</span><h3 id="sTitle">${esc(p.t)}</h3>${p.d?`<p>${esc(p.d)}</p>`:''}<div class="specs">${p.sp.map(([a,b])=>`<div><small>${esc(a)}</small><b>${esc(b)}</b></div>`).join('')}<div><small>السعر</small><b>حسب المقاس</b></div></div><a class="cta" href="${wa(p.t)}">اطلب عبر واتساب</a></div>`;
+  sheet.classList.add('open'); document.body.style.overflow='hidden';
+  document.getElementById('x').onclick = close; document.getElementById('x').focus();
+}
+function close(){ sheet.classList.remove('open'); document.body.style.overflow=''; if(last) last.focus(); }
+document.getElementById('main').addEventListener('click', e=>{ const b=e.target.closest('.item'); if(b) open(+b.dataset.k); });
+sheet.addEventListener('click', e=>{ if(e.target===sheet) close(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape' && sheet.classList.contains('open')) close(); });
+
+fetch('catalog.txt', {cache:'no-cache'}).then(r=>{ if(!r.ok) throw 0; return r.text(); })
+  .then(t=>build(parse(t)))
+  .catch(()=>{ document.getElementById('main').innerHTML = '<p class="wrap" style="padding:40px 16px">تعذّر تحميل محتوى الكتالوج. تأكد من وجود الملف catalog.txt بجانب الصفحة.</p>'; });
+}
+</script>
+</body>
+</html>
